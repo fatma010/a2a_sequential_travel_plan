@@ -15,9 +15,9 @@ import httpx
 from openai import OpenAI
 
 LLM_BASE_URL = (
-    "https://vllm-qwen3-6-route-dsp-genai.apps.lan-dev-dc1-ocp.yapikredi.com.tr/v1"
+    ""
 )
-LLM_MODEL = "qwen3-6"
+LLM_MODEL = ""
 
 DUFFEL_API_URL = "https://api.duffel.com"
 DUFFEL_ACCESS_TOKEN = os.getenv("DUFFEL_ACCESS_TOKEN", "")

@@ -22,9 +22,9 @@ import httpx
 from openai import OpenAI
 
 LLM_BASE_URL = (
-    "https://vllm-qwen3-6-route-dsp-genai.apps.lan-dev-dc1-ocp.yapikredi.com.tr/v1"
+    ""
 )
-LLM_MODEL = "qwen3-6"
+LLM_MODEL = ""
 
 LITEAPI_KEY = os.getenv("LITEAPI_KEY", "sand_xxxxxxxxxxxx")  # sandbox key buraya
 LITEAPI_URL = "https://api.liteapi.travel/v3.0"

@@ -14,9 +14,9 @@ import requests
 from openai import OpenAI
 
 LLM_BASE_URL = (
-    "https://vllm-qwen3-6-route-dsp-genai.apps.lan-dev-dc1-ocp.yapikredi.com.tr/v1"
+    ""
 )
-LLM_MODEL = "qwen3-6"
+LLM_MODEL = ""
 
 OPEN_METEO_FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 OPEN_METEO_GEO_URL = "https://geocoding-api.open-meteo.com/v1/search"

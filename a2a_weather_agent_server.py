@@ -6,7 +6,6 @@ Wraps WeatherAgent in an A2A server using a2a-sdk.
 Fetches live weather data from Open-Meteo and answers questions via qwen3-6.
 
 Usage:
-    source /storage/t0100347/stt/qwen3-1.7b/t0100347-fatma/bin/activate
     python a2a_weather_agent_server.py
 
     pkill -f "a2a_weather_agent" 2>/dev/null
